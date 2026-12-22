@@ -10,6 +10,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Added
 ### Removed
 
+## [100.2.5] - 2026-12-22
+### Fixed
+- PHP 8.5 compatibility: avoid null array offset for the reCaptcha type option without value ([#3](https://github.com/Alekseon/magento2-widget-forms-re-captcha/pull/3))
+
 ## [100.2.4] - 2026-06-29
 ### Changed
 - fix recaptcha v2
