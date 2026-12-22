@@ -41,7 +41,7 @@ class ReCaptchaType extends \Alekseon\AlekseonEav\Model\Attribute\Source\Abstrac
         $recaptchaTypes = $this->recaptchaTypeSource->toOptionArray();
         $options = [];
         foreach($recaptchaTypes as $option) {
-            $options[$option['value']] = $option['label'];
+            $options[(string) ($option['value'] ?? '')] = $option['label'];
         }
         return $options;
     }
